@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Electricity Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>⚡ Smart Electricity Usage Predictor</h1>
+
+  <div class="card">
+    <label>Total Units Purchased (kWh)</label>
+    <input type="number" id="totalUnits" placeholder="e.g. 50">
+
+    <label>Cost per kWh</label>
+    <input type="number" id="costPerUnit" placeholder="e.g. 25">
+  </div>
+
+<div class="card">
+  <h2>Add Appliance</h2>
+
+  <label>Select Device</label>
+  <select id="deviceSelect">
+    <option value="">-- Choose Device --</option>
+    <option>TV</option>
+    <option>Fridge</option>
+    <option>Electric Kettle</option>
+    <option>Microwave</option>
+    <option>Laptop</option>
+    <option>Iron Box</option>
+    <option>Fan</option>
+    <option>Lights (LED)</option>
+    <option>Router</option>
+    <option>Washing Machine</option>
+  </select>
+
+  <label>Hours Used Per Day</label>
+  <input type="number" id="applianceHours" placeholder="e.g. 3">
+
+  <button onclick="addAppliance()">Add Appliance</button>
+</div>
+
+
+  <div class="card">
+    <h2>Appliance List</h2>
+    <ul id="applianceList"></ul>
+  </div>
+
+  <div class="card result">
+    <h2>Results</h2>
+    <p id="dailyConsumption"></p>
+    <p id="dailyCost"></p>
+    <p id="daysRemaining"></p>
+  </div>
+
+  <button class="calculate-btn" onclick="calculate()">Calculate</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
